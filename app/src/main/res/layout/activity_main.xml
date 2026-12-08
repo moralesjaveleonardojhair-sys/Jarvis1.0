@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="JARVIS" android:textSize="30sp" android:textStyle="bold"
+            android:letterSpacing="0.25" android:textColor="#4FD6FF" />
+        <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="14dp" android:layout_marginBottom="14dp" android:textSize="15sp"
+            android:textColor="#D9EDFF" />
+        <Button android:id="@+id/btnStart" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Activar Jarvis" />
+        <Button android:id="@+id/btnStop" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Detener Jarvis" />
+        <Button android:id="@+id/btnPerms" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:text="1. Permisos: micrófono, llamadas, contactos" />
+        <Button android:id="@+id/btnOverlay" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="2. Permitir abrir apps (mostrar sobre otras apps)" />
+        <Button android:id="@+id/btnNotif" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="3. Acceso a notificaciones (opcional)" />
+        <Button android:id="@+id/btnBattery" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="4. Quitar ahorro de batería" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp"
+            android:textSize="14sp" android:textColor="#8AA9C4"
+            android:text="Di “Jarvis” y luego tu orden: hora, fecha, abre WhatsApp, llama a mamá, enciende la linterna, sube el volumen, temporizador de 5 minutos, alarma a las 7 30, anota comprar pan, lee mis notificaciones, llévame a Miraflores, reproduce salsa, busca recetas." />
+    </LinearLayout>
+</ScrollView>
